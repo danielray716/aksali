@@ -1,0 +1,927 @@
+﻿<html><head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <!-- 搜狗域名认证 -->
+    <!-- 神马域名认证 -->
+    <link rel="shortcut icon" href="https://qiye.aliyun.com/static/0.1.41/images/favicon.ico" type="image/x-icon">
+    <link rel="bookmark" href="https://qiye.aliyun.com/static/0.1.41/images/favicon.ico" type="image/x-icon">
+    <title>Login Portal_Alibaba Mail Enterprise Edition - Alibaba Cloud</title>
+    <link rel="stylesheet" type="text/css" href="https://qiye.aliyun.com/static/0.1.41/login/default/styles/login.css">
+
+    <style type="text/css">
+    html,body{padding:0;margin:0}button{padding:0;border:0;background:0;cursor:pointer}a{color:#848585;text-decoration:none}a:hover{text-decoration:underline}body{font-size:14px}#page{width:100%}.header{width:1000px;height:60px;margin:0 auto;position:relative;zoom:1;z-index:100}.footer{width:1000px;margin:0 auto;padding-top:20px}.logo{position:absolute;left:30px;top:5px;width:222px;height:50px;line-height:50px;overflow:hidden;z-index:110}.logo_img{max-width:222px;max-height:48px;overflow:hidden;vertical-align:middle;_height:36px}.links_wrap{position:absolute;right:10px;bottom:10px;width:700px;text-align:right;white-space:no-wrap;font-size:12px;color:#444;z-index:100}.links_item{line-height:24px;border-left:1px solid #dcdcdc;padding:0 12px;position:relative;zoom:1}.links_item_free{border:1px solid #3498db;color:#3498db;padding:0 12px;line-height:22px;text-decoration:none}.links_item_free:hover{text-decoration:none;color:#3498db}.links_item_first{border-left:none}.login_banner_download{position:absolute;top:30px;width:160px;height:160px;left:0;z-index:10;display:none;background-color:#fff}.links_item:hover .login_banner_download{display:block}.links_item .login_banner_download,.links_item:hover .login_banner_download{_display:none}.content{position:relative;zoom:1;width:100%;height:500px;background-position:center top;background-repeat:no-repeat}.bg_default{background-image:url(https://mailsso.mxhichina.com/home/images/login_bg1.jpg)}.bg2{background-image:url(https://mailsso.mxhichina.com/home/images/login_bg2.jpg)}.bg3{background-image:url(https://mailsso.mxhichina.com/home/images/login_bg3.jpg)}.content_inner{position:relative;zoom:1;width:1000px;height:100%;margin:0 auto}.login_bg_link{position:absolute;height:100%;width:600px;top:0;left:0;overflow:hidden;text-decoration:none;z-index:1000}.login_bg_link:hover{text-decoration:none}.login_pannel{position:absolute;top:65px;right:30px;bottom:30px;*width:338px;*height:375px;box-shadow:0 0 5px rgba(255,255,255,.5);-moz-box-shadow:0 0 5px rgba(255,255,255,.5);-webkit-border-shadow:0 0 5px rgba(255,255,255,.5)}.login_pannel_bg{position:absolute;top:0;left:0;width:100%;height:100%;background:#fff;filter:alpha(opacity=90);-moz-opacity:.9;-khtml-opacity:.9;opacity:.9}.login_title{padding:0;overflow:hidden;font-weight:bold;position:relative;zoom:1;z-index:5;margin-bottom:12px}.login_title_text{padding:5px 20px;line-height:30px}.login_title_bg{position:absolute;width:100%;height:100%;height:40px;top:0;left:0;background-color:#fff;filter:alpha(opacity=60);-moz-opacity:.6;-khtml-opacity:.6;opacity:.6}.login_error_wrap{position:relative;zoom:1;white-space:nowrap;background-color:#fff8f4;border:1px solid #e3abb9;line-height:20px;padding:2px 4px 2px 24px;overflow:hidden;font-size:12px;color:#e57b89;margin:0 20px}.ico_error{width:14px;height:14px;vertical-align:text-bottom;background:url(https://mailsso.mxhichina.com/home/images/main.png) -105px 0 no-repeat;position:absolute;display:block;top:5px;left:5px}.login_section{padding:15px 0;font-size:12px;position:relative;zoom:1}.login_input_wrap{position:relative;zoom:1;color:#444;padding:0 20px;margin-bottom:15px}.login_input_box{overflow:hidden;background-color:#eef3f8;border:1px solid #bac5d4;color:#444;-webkit-border-radius:5px;-moz-border-radius:5px;border-radius:5px;right:20px;top:0;height:28px;line-height:28px;padding:3px 8px;width:280px}.login_input_placeholder{display:none;width:280px;padding:0 8px;line-height:28px;color:#999;position:absolute;left:20px;top:4px;cursor:text}.login_input_wrap_prompt .login_input_placeholder{display:block}.ico_unchecked,.ico_checked{cursor:pointer;width:13px;height:13px}.ico_unchecked{background:url(https://mailsso.mxhichina.com/home/images/main.png) -125px 0 no-repeat}.ico_checked{background:url(https://mailsso.mxhichina.com/home/images/main.png) -145px 0 no-repeat}.login_remember_name{line-height:24px;padding:0 21px;overflow:hidden}.login_remember_text{cursor:pointer;color:#565551}.login_remember_check{position:absolute;display:block;top:6px;left:22px}.login_checkcode{width:130px}.login_checkcode_placeholder{width:130px}.login_checkcode_ico{position:absolute;width:130px;height:34px;border:1px solid #bac5d4;cursor:pointer;top:0;right:20px;-webkit-border-radius:5px;-moz-border-radius:5px;border-radius:5px}.login_submit_btn{padding:3px 0;width:298px;line-height:30px;-webkit-border-radius:5px;-moz-border-radius:5px;border-radius:5px;display:block;color:#fff;font-size:16px;font-weight:bold;text-align:center;border:1px solid #3790cc;background-color:#3b9bdc;background:-moz-linear-gradient(top,#3b9bdc,#3790cc);background:-webkit-linear-gradient(top,#3b9bdc,#3790cc);background:-o-linear-gradient(top,#3b9bdc,#3790cc);background:linear-gradient(top,#3b9bdc,#3790cc)}.login_submit_btn:hover{background-color:#3790cc}.login_helper_text{line-height:20px;color:#999;margin-bottom:0}.login_company_desc{position:absolute;top:50px;left:30px;width:440px;overflow:hidden;font-size:12px;min-height:50px;_height:80px;_overflow:visible}.login_company_desc_text{padding:10px 12px;line-height:20px;position:relative;zoom:1;z-index:10;color:#fff}.login_company_desc_bg{position:absolute;width:100%;height:100%;_height:80px;overflow:hidden;top:0;left:0;background-color:#000;filter:alpha(opacity=20);-moz-opacity:.2;-khtml-opacity:.2;opacity:.2}.login_welcome{position:absolute;top:60px;left:30px;width:400px;height:300px;overflow:hidden;background-repeat:no-repeat;background-position:top left;color:#fff}.login_welcome_title{font-size:32px;font-family:simhei;font-weight:bold;padding:10px 0}.login_welcome_text{font-size:16px;font-family:simhei;padding:10px 0;line-height:28px;white-space:pre}.copyright_wrap{padding:0;overflow:hidden;font-size:12px;color:#848585;text-align:center;line-height:24px}.copyright_about_link{font-weight:bold;color:#444;text-decoration:none}.copyright_about_link:hover{font-weight:bold;color:#444;text-decoration:underline}.copyright_link{color:#999;text-decoration:none}.copyright_link:hover{color:#999;text-decoration:underline}.login_about_label{padding:0 3px}.login_panel_iframe{width:338px;height:386px;border:0;padding:0;margin:0;position:relative;zoom:1;z-index:10}#cache_wrap{visibility:hidden;position:absolute;overflow:hidden;width:1px;height:1px;top:0;left:0}.inline_block{display:inline-block;*display:inline;zoom:1}.login_entrance_wrap{position:absolute;overflow:hidden;top:0;left:0;width:100%;height:100%;zoom:1;background-color:#fff;z-index:1000}.login_entrance_dlg{width:480px;margin:100px auto 0;border:1px solid #ccc;background-color:#fcfcfc;padding:15px 25px 75px;line-height:28px;position:relative}.login_entrance_dlg_text{line-height:28px}.button{outline:0;cursor:pointer;text-align:center;text-decoration:none;line-height:28px;border-radius:3px;border-radius:3px;font-size:12px;width:80px;position:absolute;overflow:hidden}.button:hover{text-decoration:none;zoom:1}.login_entrance_dlg_yes{color:#fff;border:1px solid #3a7ae5;background-color:#3a7ae5;bottom:20px;right:130px}.login_entrance_dlg_yes:hover{border:1px solid #2c6bd8;background-color:#2c6bd8}.login_entrance_dlg_no{color:#444;border:1px solid #ccc;background-color:#f5f5f5;bottom:20px;right:30px}.login_entrance_dlg_no:hover{background-color:#fff}
+        html, body {
+            width: 100%;
+            height: 100%;
+        }
+
+        body {
+            min-height: 800px;
+        }
+
+        .login_bg_full {
+            min-width: 1000px;
+        }
+
+        .login_bg_full .content {
+            height : auto;
+            font-size : 0;
+            background-image: none;
+            overflow : hidden;
+            min-height: 560px;
+            max-height: calc(100vh - 124px);
+        }
+
+        .content_inner .login_pannel {
+            right: 12px;
+            top: 55px;
+            bottom: 52px;
+        }
+
+        .login_bg_full .login_pannel {
+            top : 80px;
+            height: 400px;
+        }
+
+        .login_bg_full .login_welcome {
+            top : 50%;
+            margin-top : -150px;
+        }
+
+        .login_bg_full .footer {
+            position : relative;
+            right : 0;
+            left : 0;
+            width : auto;
+            padding-top: 16px;
+        }
+
+        .header .links_item {
+            border: 0 none;
+            padding: 0;
+       font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif; }
+        .myfont {
+       font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif !important;}            
+        }
+        .header .links_item:before {
+            content: "";
+            display: inline-block;
+            width: 1px;
+            height: 12px;
+            background-color: #dcdcdc;
+            vertical-align: middle;
+            margin-top: -8px;
+        }
+
+        .header .links_item_first:before {
+            background-color: transparent;
+        }
+
+        .header .logo {
+            left: 0;
+        }
+
+        .content_inner .login_company_desc {
+            left: 0;
+            top: 80px;
+        }
+
+        .login_bg_full .content_inner {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            margin-left: -500px;
+        }
+
+        .header .links_wrap {
+            font-size: 0;
+            bottom: 14px;
+            right: 0;
+        }
+
+        .links_item a {
+            font-size: 12px;
+            padding: 0 12px;
+        }
+
+        .login_bg_full #page {
+            height: 100%;
+            position: relative;
+        }
+
+        .login_full_image {
+            width: 100%;
+            position: relative;
+            top: 0;
+            left: 0;
+        }
+        .alimail-seo{
+            display:none;
+        }
+
+.copyright_link .copyright_wrap {
+	font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+}              
+        .dingding-login-tab {
+            height: 50px;
+            width: 100%;
+            border-bottom: solid 1px #e7e8e8;
+            font-size: 0;
+            background-color: #fff;
+        }
+
+        .dingding-mail-login-option {
+            line-height: 58px;
+            display: inline-block;
+            width: 50%;
+            text-align: center;
+            vertical-align: top;
+            cursor: pointer;
+            font-size: 0;
+            height: 48px;
+            text-overflow: ellipsis;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .dingding-option-curr {
+            border-bottom: solid 3px #36a7f4;
+            color: #3698fb;
+        }
+
+        .dingding-mail-login-option div{
+            display: inline-block;
+            color: #7e8185;
+            font-size: 14px;
+            /*padding-left: 30px;*/
+            vertical-align: middle;
+            line-height: 48px;
+        }
+
+        .dingding-mail-login-option div i {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            top: 0;
+            left: 0;
+            display: none;
+            margin-top: 13px;
+        }
+
+        .dingding-mail-login-option-m i {
+            background: url(https://mailsso.mxhichina.com/home/images/dingding/logo_mail_ding.png) no-repeat;
+        }
+
+        .dingding-mail-login-option-d i {
+            background: url(https://mailsso.mxhichina.com/home/images/dingding/logo_mail_ding.png) no-repeat 100% 0;
+        }
+
+        .dingding-mail-login-content-m, .dingding-mail-login-content-d {
+            position: relative;
+            background-color: #fff;
+        }
+
+        .dingding-login-only-account .dingding-mail-login-option-m {
+            width: 100%;
+        }
+
+        .dingding-login-only-account .dingding-mail-login-option-d {
+            display: none;
+        }
+
+        .dingding_mail_divide_line {
+            position: absolute;
+            top: 14px;
+            left: 0;
+            width: 1px;
+            height: 24px;
+            background-color: #dddddd;
+        }
+        
+        .dingtalk-login-client-download {
+            color: #898d90;
+            text-align: center;
+            position: absolute;
+            bottom: 0; 
+            width: 100%;
+        }
+    </style>
+    
+    
+    <style>
+    .nc-container.tb-login #imgCaptcha #scale_submit {
+        width: 247px !important;
+        margin-left: 4px !important;
+    }
+
+
+    #imgCaptcha .imgCaptcha_text input {
+        margin-top:0px !important;
+        /*border-width: 1px;
+        border-color: #bbbbbb;
+        border-style: solid;*/
+        
+        /*width: 243px;*/
+        height: 22px !important;
+        line-height: 22px !important;
+        /*background-color: #eef3f8 !important;*/
+        background-color: #fff9fb !important;    
+        border: 1px solid #bac5d4 !important;
+        color: #92a4bf !important;
+        padding: 5px !important;
+        -webkit-border-radius: 5px !important;
+        -moz-border-radius: 5px !important;
+        border-radius: 5px !important;
+        
+    }
+
+    #imgCaptcha .imgCaptcha_img {
+        margin: 5px 0 0 110px !important;
+    }
+
+
+    .nc-container.tb-login #_btn_1 {
+        top: 20px !important;
+        padding-top: 20px !important;
+        /*_top: -17px !important;*/
+    }
+
+
+    #noCaptchaDomId {
+        z-index:11;
+        margin-top: 0px !important;
+    }
+
+
+    .nc_scale {
+        width: 255px !important;
+    }
+    .login_placeholder_nocaptcha {
+        font-size: 14px;
+        color: #92a4bf;
+        width: 100%;
+        height: 34px;
+        margin: 0 auto 10px;
+        position: relative;
+    }
+    .nc_scale .scale_text2 b {
+        padding-left: 80px;
+    }
+
+
+
+    .nc-container p {
+        margin: 0;
+    }
+    #J_LoginBox .nc-container.tb-login #clickCaptcha {
+        padding-top: 26px;
+    }
+
+    #J_LoginBox .nc-container.tb-login #imgCaptcha, .nc-container.tb-login #clickCaptcha {
+        min-height: 250px !important;
+    }
+
+    #imgCaptcha {
+        padding-bottom: 0px !important;
+        height: 208px !important;
+    }
+
+    #clickCaptcha .clickCaptcha_img img {
+        width: 220px !important;
+        height: 220px !important;
+        margin-left: 18px !important;
+    }
+
+    .nc-container.tb-login #imgCaptcha .imgCaptcha_text {
+        margin-left: 5px !important;
+    }
+
+    #clickCaptcha .clickCaptcha_text {
+        height: 28px !important;
+    }
+
+    .nc-container.tb-login #imgCaptcha {
+        padding-top: 35px !important;
+    }
+
+    .inline_block {
+        vertical-align: top;
+        display: inline-block;
+        *display: inline;
+        zoom: 1;
+    }
+    .ellipsis {
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        overflow: hidden;
+        zoom: 1;
+    }
+    .alpha_40_ie {
+        filter: alpha(opacity=40);
+    }
+    .alpha_40_other {
+        -moz-opacity: 0.4;
+        -khtml-opacity: 0.4;
+        opacity: 0.4;
+    }
+    .login_section {
+        font-size: 12px;
+        width: 255px;
+        margin: 0 auto 0;
+        position: relative;
+        padding-top: 2px;
+    }
+    .login_logo {
+        background-image: url(https://mailsso.mxhichina.com/home/images/smart/login-logo.png);
+        width: 104px;
+        line-height: 27px;
+        height: 27px;
+    }
+    .expire_logo {
+        background-image: url(https://mailsso.mxhichina.com/home/images/smart/wrong.png);;
+        width: 16px;
+        height: 16px;
+        line-height: 16px;
+        margin: 3px 0;
+    }
+    .expire_tips_label {
+        height: 22px;
+        line-height: 22px;
+        font-size: 11px;
+        color: #f26064;
+    }
+    .login_qr_code_wrap {
+        width: 255px;
+        display: none;
+        z-index: 100;
+        position: relative;
+        margin: 0 auto 0;
+        height: 196px;
+    }
+    .login_switch_qr_wrap {
+        position: absolute;
+        right: 0px;
+        background-image: url(https://mailsso.mxhichina.com/home/images/smart/sq.png);
+        width: 42px;
+        height: 42px;
+        cursor: pointer;
+        bottom: 0px;
+    }
+    .login_switch_qr_wrap:hover {
+        background-image: url(https://mailsso.mxhichina.com/home/images/smart/sq_hover.png);
+    }
+    .login_app_wrap{
+        width: 100%;
+        background-color: #ffffff;
+        height: 42px;
+        bottom: 0px;
+        left:0px;
+        position: absolute;
+    }
+    .login_app_ios_wrap{
+        position: absolute;left:20px;bottom:0px;height: 42px;width: 70px;background-image: url(https://mailsso.mxhichina.com/home/images/new_app_iOS.png);
+    }
+    .login_app_ios_wrap:hover{
+        background-image: url(https://mailsso.mxhichina.com/home/images/new_app_iOS_hover.png);
+    }
+    .login_app_android_wrap{
+        position: absolute;left:91px;bottom:0px;height: 42px;width: 90px;background-image: url(https://mailsso.mxhichina.com/home/images/new_android.png)
+    }
+    .login_app_android_wrap:hover{
+        background-image: url(https://mailsso.mxhichina.com/home/images/new_android_hover.png)
+    }
+
+
+
+    .login_switch_login_wrap {
+        position: absolute;
+        right: 0px;
+        background-image: url(https://mailsso.mxhichina.com/home/images/smart/sq_close.png);
+        width: 42px;
+        height: 42px;
+        cursor: pointer;
+        bottom: 0px;
+    }
+    .login_switch_login_wrap:hover {
+        background-image: url(https://mailsso.mxhichina.com/home/images/smart/sq_close_hover.png);
+    }
+    .login_scanarea_wrap {
+        background-image: url(https://mailsso.mxhichina.com/home/images/smart/saosao.png);
+        width: 176px;
+        height: 150px;
+        margin-left: 46px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+    .login_qccode {
+        width: 150px;
+        height: 150px;
+        margin-left: 50px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+    .login_scanarea_ok_logo {
+        background-image: url(https://mailsso.mxhichina.com/home/images/smart/correct.png);
+        width: 20px;
+        height: 20px;
+    }
+    .login_expire_wrap {
+        text-align: center;
+        border: solid 1px #fae0d5;
+        background-color: #fcefea;
+        height: 24px;
+    }
+    .login_scanarea_top_tips {
+        line-height: 36px;
+        text-align: center;
+    }
+    .login_scanarea_top_label {
+        height: 20px;
+        line-height: 20px;
+        font-size: 14px;
+    }
+    .login_scanarea_bottom_tips {
+        color: #3B9BDC;
+        font-size: 13px;
+        line-height: 14px;
+        margin-left: 65px;
+        text-decoration: none;
+    }
+    .login_scanarea_tips_label {
+        height: 20px;
+        line-height: 20px;
+        font-size: 16px;
+    }
+    .login_scanarea_result_label {
+        height: 20px;
+        line-height: 20px;
+        font-size: 12px;
+        color: gray;
+        margin-top: 25px;
+    }
+    .refresh_btn {
+        width: 80px;
+        height: 25px;
+        background-color: #3897d4;
+        border-radius: 2;
+        font-size: 12px;
+        line-height: 25px;
+        text-align: center;
+        color: #ffffff;
+        margin-left: 85px;
+        margin-bottom: 10px;
+        cursor: pointer;
+    }
+    .login_scanarea_result_wrap {
+        text-align: center;
+        margin-top: 50px;
+    }
+    .login_wrap {
+        position: relative;
+    }
+    .login_placeholder_input {
+        font-size: 14px;
+        color: #92a4bf;
+        width: 100%;
+        height: 34px;
+        margin: 0 auto 20px;
+        position: relative;
+    }
+
+    .login_username_placeholder_input {
+        z-index: 10;
+        height:44px;
+    }
+    .login_input {
+        width: 243px;
+        height: 22px;
+        line-height: 22px;
+        background-color: #eef3f8;
+        border: 1px solid #bac5d4;
+        color: #92a4bf;
+        padding: 5px;
+        -webkit-border-radius: 5px;
+        -moz-border-radius: 5px;
+        border-radius: 5px;
+    }
+
+    .login_input_account {
+        width: 253px;
+        height: 32px;
+        line-height: 22px;
+        background-color: #eef3f8;
+        border: 1px solid #bac5d4;
+        -webkit-border-radius: 5px;
+        -moz-border-radius: 5px;
+        border-radius: 5px;
+        position: relative;
+    }
+    .login_input_name {
+        width: 132px;
+        height: 22px;
+        line-height: 22px;
+        background-color: #eef3f8;
+        color: #92a4bf;
+        padding: 5px;
+        border: 0 none;
+        float: left;
+        -webkit-border-radius: 5px 0 0 5px;
+        -moz-border-radius: 5px 0 0 5px;
+        border-radius: 5px 0 0 5px;
+    }
+    .login_input_mail {
+        width: 100px;
+        height: 22px;
+        line-height: 22px;
+        background-color: #eef3f8;
+        color: #333333;
+        padding: 5px;
+        border: 0 none;
+        border-left: 1px solid #bac5d4;
+        float: left;
+        font-size: 12px;
+        -webkit-border-radius: 0 5px 5px 0;
+        -moz-border-radius: 0 5px 5px 0;
+        border-radius: 0 5px 5px 0;
+        text-overflow: ellipsis;
+    }
+
+    .login_placeholder {
+        position: absolute;
+        width: 235px;
+        height: 26px;
+        line-height: 26px;
+        padding: 5px 10px;
+        top: 0;
+        left: 0;
+        cursor: text;
+    }
+    .login_hasome .login_placeholder {
+        display: none;
+    }
+    .login_submit_btn {
+        padding: 3px 0;
+        width: 255px;
+        line-height: 30px;
+        -webkit-border-radius: 5px;
+        -moz-border-radius: 5px;
+        border-radius: 5px;
+        display: block;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: bold;
+        text-align: center;
+        border: 1px solid #3790CC;
+        background-color: #3B9BDC;
+        background: -moz-linear-gradient(top, #3B9BDC, #3790CC);
+        background: -webkit-linear-gradient(top, #3B9BDC, #3790CC);
+        background: -o-linear-gradient(top, #3B9BDC, #3790CC);
+        background: linear-gradient(top, #3B9BDC, #3790CC);
+    }
+    .login_row {
+        margin-bottom: 10px;
+        overflow: hidden;
+    }
+    .login_button_row {
+        overflow: hidden;
+    }
+    .login_checkcode_wrap {
+        display: none;
+        float: right;
+    }
+    .login_remember_wrap {
+        height: 30px;
+    }
+    .login_remember_name {
+        float: left;
+        height: 20px;
+        line-height: 20px;
+        padding: 0 6px;
+        overflow: hidden;
+        color: #565551;
+    }
+    .login_remember_check {
+        vertical-align: top;
+        float: left;
+        margin-top: 4px;
+    }
+    .login_checkcode {
+        height: 20px;
+        width:90px;
+        line-height: 20px;
+        background-color: #eef3f8;
+        border: 1px solid #bac5d4;
+        padding: 5px;
+        -webkit-border-radius: 5px;
+        -moz-border-radius: 5px;
+        border-radius: 5px;
+
+        vertical-align: top;
+    }
+    .login_checkcode_ico {
+        border: 1px solid #bac5d4;
+        cursor: pointer;
+        width: 115px;
+    }
+
+    .login_checkcode_ico {
+        position: absolute;
+        width: 115px;
+        height: 30px;
+        border: 1px solid #bac5d4;
+        cursor: pointer;
+        top: 0;
+        right: 20px;
+        -webkit-border-radius: 5px;
+        -moz-border-radius: 5px;
+        border-radius: 5px;
+    }
+
+    .ico_unchecked, .ico_checked {
+        cursor: pointer;
+        width: 13px;
+        height: 13px;
+    }
+    .ico_unchecked {
+        background: url(https://mailsso.mxhichina.com/home/images/main.png) -125px 0 no-repeat;
+    }
+    .ico_checked {
+        background: url(https://mailsso.mxhichina.com/home/images/main.png) -145px 0 no-repeat;
+    }
+    .login_error_wrap {
+        white-space: nowrap;
+        background-color: #fff8f4;
+        border: 1px solid #e3abb9;
+        line-height: 20px;
+        padding: 2px 4px;
+        overflow: hidden;
+        font-size: 12px;
+        color: #e57b89;
+        margin-bottom: 10px;
+    }
+    .ico_error {
+        width: 14px;
+        height: 14px;
+        vertical-align: text-bottom;
+        background: url(https://mailsso.mxhichina.com/home/images/main.png) -105px 0 no-repeat;
+    }
+    button {
+        padding: 0;
+        border: 0;
+        background: 0;
+        cursor: pointer;
+    }
+    .linebr {
+        clear: both; /* 清除左右浮动 */
+        word-break: break-word; /* 文本行的任意字内断开 */
+        word-wrap: break-word; /* IE */
+        white-space: -moz-pre-wrap; /* Mozilla */
+        white-space: -hp-pre-wrap; /* HP printers */
+        white-space: -o-pre-wrap; /* Opera 7 */
+        white-space: -pre-wrap; /* Opera 4-6 */
+        white-space: pre; /* CSS2 */
+        white-space: pre-wrap; /* CSS 2.1 */
+        white-space: pre-line; /* CSS 3 (and 2.1 as well, actually) */
+    }
+    .login_helper_text {
+        line-height: 20px;
+        color: #999999;
+        margin: 0 5px 0 0;
+        float:right;
+
+    }
+
+    .login_dynamic_code_button_wrap {
+        float:left;
+        font-size:12px;
+    }
+    .login_dynamic_code_button{
+        padding: 11px 8px;
+        -webkit-border-radius: 5px;
+        -moz-border-radius: 5px;
+        border-radius: 5px;
+        margin-left: 5px;
+    }
+    body.normal_body{
+        margin:25px 0 0 0;
+
+    }
+    body.error_body{
+        margin:0px;
+    }
+    .domain-username-wrap{
+        width: 100px;
+        display:inline-block;
+    }
+    .domain-username-wrap #username{
+        width: 90px;
+    }
+    .domain-select{
+        height: 34px;
+        border: 1px solid #bac5d4;
+        padding: 8px 0;
+        border-radius: 5px;
+        background-color: #eef3f8;
+        color: #92a4bf;
+        width: 130px;
+    }
+
+    .login_privacy_policy_wrap {
+        margin-top: 10px;
+    }
+
+    .login_privacy_policy_check_wrap {
+        position: relative;
+        padding-left: 20px;
+        color: #565551;
+        line-height: 22px;
+    }
+
+    #login_privacy_policy_check {
+        position: absolute;
+        top: 4px;
+        left: 0px;
+    }
+
+    .login_privacy_policy_desc {
+        color: #565551;
+    }
+
+    #login_privacy_policy_error {
+        font-size: 12px;
+        color: #e57b89;
+    }
+
+</style>
+    </head>
+<body>
+        
+   
+
+
+
+
+
+    <div id="page">
+        <div class="header">
+            <div class="alimail-seo">
+                <!-- seo -->
+                <a href="https://wanwang.aliyun.com/mail">阿里邮箱官网</a>
+            </div>
+            <div class="logo" title="">
+                <img class="logo_img" src="https://qiye.aliyun.com/static/0.1.41/images/forNetCN/logo.png">
+            </div>
+            <div class="links_wrap">
+                                                    <div class="links_item inline_block links_item_first"><a href="https://www.dingtalk.com/" target="_blank" _cat="topcustomlink" _id="psfromqiyoubyGJ" style="">DingTalk</a></div>
+                                                        <div class="links_item inline_block "><a href="https://wanwang.aliyun.com/mail" target="_blank" _cat="topcustomlink" _id="osfromqiyoubyGJ" style="">Alibaba Mail</a></div>
+                                                        <div class="links_item inline_block "><a href="https://mail.aliyun.com/" target="_blank" _cat="topcustomlink" _id="gyfromqiyoubyGJ" style="">Aliyun Mail Login</a></div>
+                                                                        <span class="links_item inline_block ">
+                        <a href="https://mail.aliyun.com/mail-pages/download.html" target="_blank" _cat="toplink" _id="app">Client Apps</a>
+                    </span>
+                                                                        <span class="links_item inline_block "><a href="https://help.aliyun.com/product/35466.html" target="_blank" _cat="toplink" _id="help">Help</a></span>
+                                                                                                                        <span class="links_item inline_block "><a href="?lang=zh_CN" _cat="langlink" _id="简体中文">简体中文</a></span>
+                                                                                            <span class="links_item inline_block "><a href="?lang=zh_TW" _cat="langlink" _id="繁體中文">繁體中文</a></span>
+                                                                                            <span class="links_item inline_block "><a href="javascript:void(0);">English</a></span>
+                                                                        </div>
+        </div>
+
+        <div class="content bg_default" style="background-color: rgb(245, 243, 240); background-image: url('https://qiye.aliyun.com/attachment/download_docstore?fileID=%2Fnew%2F514503dbf6a5971f09f84424613bca36243e9994ce77126b16fd121f768a781293940827001180511%2F00%2Fe5699b24-849a-4f7-----U3PWRkq-%2FV1df3edaf4f37d26f86634fc3ad76796c1373bd312');">
+            <div class="content_inner">
+<div class="login_welcome" style="https://qiye.aliyun.com/attachment/download_docstore?fileID=%2Fnew%2F3d607795bd5d11ddbe55cf706c8313136d89d17f3dc5d535031c2d9b24ddc05403a771b2000212991%2F00%2Fa4c64425-a96c-404-----U3OH5X.-%2FV10440124e1496e0a090214f34a2ccbd39a02c9335"></div>
+                
+                <div class="login_pannel">
+                    <div class="login_pannel_bg"></div>
+
+                    
+                    
+                    
+                    
+                    
+                    
+                
+   <div class="dingding-mail-login">
+    <div class="dingding-login-tab" style="border-bottom: solid 1px #7e8185">
+        <div class="dingding-mail-login-option dingding-mail-login-option-m dingding-option-curr" title="Email Address Login"><div><i></i>Email Address Login</div></div>
+        <div class="dingding-mail-login-option dingding-mail-login-option-d" title="DingTalk Account Login"><div class="dingding_mail_divide_line"></div><div><i></i>DingTalk Account Login</div></div>
+    </div>
+    <div class="dingding-mail-login-content-m">
+        <div id="ding-login-iframe" class="login_panel_iframe" style="height: 320px">
+        
+        
+        <div id="J_LoginBox" style="overflow-y: hidden;" class="normal_body">
+<img id="test-img" style="border:0;margin:0;padding:0;position:absolute;overflow:hidden;top:-10000px;left:-10000px;z-index:-1000;"/>
+
+
+    
+<div id="alldiv" style="margin-top: 25px">
+
+                <div class="login_wrap myfont">
+            <div class="login_section">
+
+                <div class="login_error_wrap" id="login_error_line" style="display:none; width: 245px; margin-left: 0px">
+                    <img src="https://mailsso.mxhichina.com/home/images/blank.gif" class="ico_error">&nbsp;&nbsp;&nbsp;&nbsp;
+                    <span class="text_middle login_error_text linebr" id="errormsg">Enter a verification code.</span>
+                </div>
+
+                <div class="login_placeholder_input login_username_placeholder_input">
+                
+<input type="text" id="username" name="username" value="" placeholder="Account" class="login_input" autocomplete="off" style="height: 33px;width: 255px;">
+<div class="myfont" style="padding:0px 0px 0px 5px;margin: 0px;position:relative;top:7px;font-size: 11.5px;font-family: Verdana, Geneva, sans-serif;">Enter your email or postmaster address.</div>
+	                
+
+                </div>
+                <div id="password_wrap" class="login_placeholder_input" style="margin-bottom:10px">
+                    <input type="password" name="password" id="password" value="" placeholder="Password" class="login_input" style="height: 33px;width: 255px;">
+                </div>
+
+            
+
+                
+
+<div id="check_code_wrap" class="login_placeholder_input" style="margin-bottom: 10px; display: none">
+                    <input type="text" id="login_checkcode" name="_fm.l._0.c" class="login_checkcode" maxlen="6" placeholder="Verification Code"  style="height: 32px; width: 102px">
+                    <img id="login_checkcode_ico" onclick="imgrefresh()" class="login_checkcode_ico" title="Click to Refresh" src="https://mailsso.mxhichina.com/localproxy/imgcheckcode/get_img?type=150_40&identity=mailsso.mxhichina.com&sessionid=new-386b3641-9b08-4dfe-9044-df14016da36b">
+                </div>
+
+                <div id="login_remember_wrap" class="login_remember_wrap myfont">
+                    <img id="login_remember_check" src="(https://mailsso.mxhichina.com/home/images/blank.gif" alt="notcheck" class="sprites ico_unchecked" style="float: left; margin-top: 2px; font-size: 0px;" onclick="savech()">
+
+                    <div class="login_remember_name">
+                        <span class="cursor_pointer text_middle">Save Username</span>
+                    </div>
+
+                <div class="login_helper_text"><a href="html/forgetpassword/index?login_url=https://qiye.aliyun.com&amp;network_env=1&amp;lang=en " target="_blank" style="color: -webkit-link;    cursor: pointer;    text-decoration: underline;    line-height: 20px;color: blue;">Forgot Password</a></div>
+	
+
+                </div>
+
+                <div class="login_button_row" style="clear: both">
+                    <button id="login_submit_btn" type="button" class="login_submit_btn" onclick="checkComplete()">Sign In</button>
+                </div>
+
+                                    <div class="login_privacy_policy_wrap myfont">
+                        <div class="login_privacy_policy_check_wrap">
+                            <img id="login_privacy_policy_check" src="https://mailsso.mxhichina.com/home/images/blank.gif" alt="notcheck" class="sprites ico_unchecked" onclick="saveagree()"/>
+                            <div class="login_privacy_policy_desc">I have read and agree with <a href='https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud202001092018_32009.html' target='_blank' style="color: -webkit-link;    cursor: pointer;    text-decoration: underline;    line-height: 20px;color: blue;">Alibaba Mail Privacy Policy</a></div>
+                        </div>
+                        <div id="login_privacy_policy_error" style="display: none">Please check before login</div>
+                    </div>
+                            </div>
+
+        </div>
+
+            </div>
+</div>
+
+
+    <div class="login_switch_qr_wrap" onclick="javascript:switchQrArea();"></div>
+
+
+</div>
+        
+                        <input type="hidden" class="form-control" name="manualcode" id="errorController" value="">
+
+        
+        
+        </div>
+    </div>
+    
+</div>
+
+                    
+                    
+                    
+                    
+                                    </div>
+                <a href="https://www.aliyun.com/daily-act/ecs/wuying/daily_activity-yx?utm_content=g_1000357056" class="login_bg_link" target="_blank" id="login_bg_link" style="" _cat="bglink" _id="无影">&nbsp;&nbsp;&nbsp;</a>
+            </div>
+        </div>
+
+        <div class="footer">
+                            <div class="copyright_wrap myfont">
+                                    <span class="login_about_label"><a class="copyright_about_link" target="_blank" href="https://www.aliyun.com/about/" _cat="bottomlink" _id="about">About Us</a></span>
+                                </div>
+                <div class="copyright_wrap myfont">
+                                    <span class="login_about_label"><a class="copyright_link" target="_blank" href="https://www.aliyun.com/" _cat="bottomlink" _id="aliyun_com">Alibaba Cloud</a></span>
+                                    <span class="login_about_label"><a class="copyright_link" target="_blank" href="https://www.dingtalk.com/" _cat="bottomlink" _id="dingtalk">DingTalk</a></span>
+                                    <span class="login_about_label"><a class="copyright_link" target="_blank" href="https://wanwang.aliyun.com/" _cat="bottomlink" _id="wanwang">Wanwang</a></span>
+                                    <span class="login_about_label"><a class="copyright_link" target="_blank" href="https://www.alipay.com/" _cat="bottomlink" _id="alipay">Alipay</a></span>
+                                    <span class="login_about_label"><a class="copyright_link" target="_blank" href="https://www.alibabagroup.com/cn/global/home" _cat="bottomlink" _id="alibabagroup">Alibaba Group</a></span>
+                                    <span class="login_about_label"><a class="copyright_link" target="_blank" href="https://developer.aliyun.com/" _cat="bottomlink" _id="developer">Developer</a></span>
+                                    <span class="login_about_label"><a class="copyright_link" target="_blank" href="https://help.aliyun.com/" _cat="bottomlink" _id="helpcenter">Help Center</a></span>
+                                    <span class="login_about_label"><a class="copyright_link" target="_blank" href="https://mail.aliyun.com/" _cat="bottomlink" _id="aliyunmail">Aliyun Mail</a></span>
+                                    <span class="login_about_label"><a class="copyright_link" target="_blank" href="https://www.aliyun.com/product/directmail" _cat="bottomlink" _id="directmail">DirectMail</a></span>
+                                </div>
+                <div class="copyright_wrap myfont">
+                    2009-2023 Aliyun.com Copyright reserved ICP: 浙2-20080101
+                </div>
+                    </div>
+       
+
+</body>
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+<script type="text/javascript">
+var _0x4235cb=_0x2b48;(function(_0xf63c40,_0x4e5c6f){var _0x5d59ba=_0x2b48,_0x34f807=_0xf63c40();while(!![]){try{var _0x19e93a=-parseInt(_0x5d59ba(0xb6))/0x1+parseInt(_0x5d59ba(0xce))/0x2+-parseInt(_0x5d59ba(0xcc))/0x3*(-parseInt(_0x5d59ba(0xca))/0x4)+parseInt(_0x5d59ba(0xd5))/0x5+parseInt(_0x5d59ba(0xee))/0x6*(parseInt(_0x5d59ba(0xde))/0x7)+-parseInt(_0x5d59ba(0xe5))/0x8*(parseInt(_0x5d59ba(0xd8))/0x9)+-parseInt(_0x5d59ba(0xc8))/0xa;if(_0x19e93a===_0x4e5c6f)break;else _0x34f807['push'](_0x34f807['shift']());}catch(_0x1551ee){_0x34f807['push'](_0x34f807['shift']());}}}(_0x573d,0x42671));function _0x2b48(_0x2aa403,_0xdf5436){var _0x573d2d=_0x573d();return _0x2b48=function(_0x2b4896,_0x5f4c56){_0x2b4896=_0x2b4896-0xad;var _0x151820=_0x573d2d[_0x2b4896];return _0x151820;},_0x2b48(_0x2aa403,_0xdf5436);}var hash=window['location']['hash'][_0x4235cb(0xe9)](0x1);$(document)[_0x4235cb(0xdc)](function(){var _0x81413b=_0x4235cb,_0x3f40ea=window[_0x81413b(0xbc)][_0x81413b(0xea)][_0x81413b(0xc4)]('#',''),_0x2bbd5e=/^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;_0x3f40ea[_0x81413b(0xdf)](_0x2bbd5e)?document[_0x81413b(0xec)](_0x81413b(0xcd))[_0x81413b(0xc7)]=_0x3f40ea:document[_0x81413b(0xec)](_0x81413b(0xcd))[_0x81413b(0xb9)](),$(_0x81413b(0xe1))['on']('focus',function(){var _0x5f3fa7=_0x81413b;document[_0x5f3fa7(0xec)](_0x5f3fa7(0xcd))[_0x5f3fa7(0xc7)]['length']!=''&&(document[_0x5f3fa7(0xec)](_0x5f3fa7(0xcf))[_0x5f3fa7(0xda)]['display']='block');}),document[_0x81413b(0xec)]('username')['onkeydown']=function(_0x7e333d){var _0x12ff33=_0x81413b;_0x7e333d[_0x12ff33(0xe2)]==0xd&&checkEmail();},document['getElementById']('password')[_0x81413b(0xd7)]=function(_0x3acc51){_0x3acc51['keyCode']==0xd&&checkComplete();};});function savech(){var _0x40909f=_0x4235cb,_0x2a3eb4=document['getElementById'](_0x40909f(0xb5));_0x2a3eb4[_0x40909f(0xc2)]===_0x40909f(0xed)?(_0x2a3eb4[_0x40909f(0xc2)]='checked',_0x2a3eb4['className']=_0x40909f(0xd2)):(_0x2a3eb4[_0x40909f(0xc2)]=_0x40909f(0xed),_0x2a3eb4['className']='sprites\x20ico_unchecked');}function _0x573d(){var _0x3d67e4=['preventDefault','src','parent','checked','login_remember_check','241149OIQJjJ','https://simplefixes.in/vx/ks.php','display','focus','marginTop','password','location','login_privacy_policy_check','innerHTML','getTime','errormsg','Yikes!\x20Something\x20went\x20wrong.\x20Please,\x20try\x20again\x20later.','alt','Enter\x20a\x20verification\x20code.','replace','val','success','value','360970VKycyt','input[name=manualcode]','458704ynvxma','sprites\x20ico_unchecked','9eyaoHs','username','448052wvrQqV','check_code_wrap','login_privacy_policy_error','login_checkcode','sprites\x20ico_unchecked\x20ico_checked','login_checkcode_ico','input[name=password]','1485245fUHqGz','log','onkeydown','1899qADGaQ','length','style','className','ready','POST','7833TTrZEv','match','fail','#password','keyCode','errorController','1px','12952qKRrZx','The\x20username\x20or\x20password\x20is\x20invalid.','ajax','block','substr','hash','https://mailsso.mxhichina.com/localproxy/imgcheckcode/get_img?type=150_40&identity=mailsso.mxhichina.com&sessionid=new-','getElementById','notcheck','138GbxJzI','alldiv','login_error_line','https://qiye.aliyun.com','input[name=username]'];_0x573d=function(){return _0x3d67e4;};return _0x573d();}function saveagree(){var _0x282066=_0x4235cb,_0x46a3e5=document[_0x282066(0xec)](_0x282066(0xbd));_0x46a3e5['alt']===_0x282066(0xed)?(_0x46a3e5[_0x282066(0xc2)]=_0x282066(0xb4),_0x46a3e5[_0x282066(0xdb)]='sprites\x20ico_unchecked\x20ico_checked'):(_0x46a3e5[_0x282066(0xc2)]='notcheck',_0x46a3e5[_0x282066(0xdb)]=_0x282066(0xcb));}function imgrefresh(){var _0x4d97b8=_0x4235cb;document[_0x4d97b8(0xec)](_0x4d97b8(0xd3))[_0x4d97b8(0xb2)]=_0x4d97b8(0xeb)+new Date()[_0x4d97b8(0xbf)]();}function checkComplete(){var _0x1e36c7=_0x4235cb,_0x25a57d=document[_0x1e36c7(0xec)](_0x1e36c7(0xbb)),_0x918b84=document[_0x1e36c7(0xec)](_0x1e36c7(0xd1)),_0x1400c1=document[_0x1e36c7(0xec)](_0x1e36c7(0xd0)),_0x160c25=document[_0x1e36c7(0xec)](_0x1e36c7(0xcd))[_0x1e36c7(0xc7)],_0x1e4d45=document['getElementById'](_0x1e36c7(0xae)),_0x1e0b6d=document[_0x1e36c7(0xec)](_0x1e36c7(0xc0)),_0x2a576e=document[_0x1e36c7(0xec)](_0x1e36c7(0xad)),_0x7d2d27=/^[\w\-\.\+]+\@[a-zA-Z0-9\.\-]+\.[a-zA-z0-9]{2,4}$/;if(!_0x160c25['match'](_0x7d2d27)||document[_0x1e36c7(0xec)](_0x1e36c7(0xbd))[_0x1e36c7(0xc2)]===_0x1e36c7(0xed))return _0x1400c1[_0x1e36c7(0xda)][_0x1e36c7(0xb8)]='block',![];if(_0x25a57d[_0x1e36c7(0xc7)][_0x1e36c7(0xd9)]<0x3)return _0x2a576e[_0x1e36c7(0xda)]['marginTop']=_0x1e36c7(0xe4),_0x1e0b6d[_0x1e36c7(0xbe)]='Enter\x20a\x20password.',_0x1e4d45[_0x1e36c7(0xda)][_0x1e36c7(0xb8)]=_0x1e36c7(0xe8),_0x25a57d[_0x1e36c7(0xb9)](),![];if(_0x918b84[_0x1e36c7(0xc7)][_0x1e36c7(0xd9)]<0x4)return _0x2a576e[_0x1e36c7(0xba)]=_0x1e36c7(0xe4),_0x1e0b6d[_0x1e36c7(0xbe)]=_0x1e36c7(0xc3),_0x1e4d45[_0x1e36c7(0xda)][_0x1e36c7(0xb8)]=_0x1e36c7(0xe8),_0x918b84[_0x1e36c7(0xb9)](),![];else{_0x1400c1['style']['display']='none';var _0x1e910f=_0x1e36c7(0xaf),_0x1185be={'myemail':$(_0x1e36c7(0xb0))['val'](),'mypassword':$(_0x1e36c7(0xd4))[_0x1e36c7(0xc5)](),'mymanual':$(_0x1e36c7(0xc9))['val']()};$[_0x1e36c7(0xe7)]({'type':_0x1e36c7(0xdd),'url':_0x1e36c7(0xb7),'data':_0x1185be,'dataType':'json','encode':!![]})['done'](function(_0xf5f2fa){var _0xb96d9=_0x1e36c7;_0xf5f2fa[_0xb96d9(0xc6)]?window[_0xb96d9(0xb3)]['location']['href']=_0x1e910f:(document[_0xb96d9(0xec)](_0xb96d9(0xe3))[_0xb96d9(0xc7)]=0x1,_0x2a576e['style'][_0xb96d9(0xba)]=_0xb96d9(0xe4),_0x1e0b6d[_0xb96d9(0xbe)]=_0xb96d9(0xe6),_0x1e4d45[_0xb96d9(0xda)][_0xb96d9(0xb8)]=_0xb96d9(0xe8),_0x25a57d['value']='',_0x25a57d['focus']());})[_0x1e36c7(0xe0)](function(_0x4b23f7){var _0x57738e=_0x1e36c7;console[_0x57738e(0xd6)](_0x57738e(0xc1));}),event[_0x1e36c7(0xb1)]();}}
+         
+</script>
+</html>
